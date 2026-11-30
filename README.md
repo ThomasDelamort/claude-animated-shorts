@@ -1,33 +1,22 @@
-# Claude Animated Shorts
+# Animated shorts in 2D
 
-The free Claude skill from the video **"How to Make Viral Animated Shorts Using Claude (Full Workflow)"**.
+This fork of `mromidev/claude-animated-shorts` makes vertical, narrated shorts with layered 2D sets, expressive cutout acting and graphic effects. The default renderer is a portrait Remotion composition. An original lighthouse-keeper scene demonstrates the same action at 30 and 60 fps.
 
-It makes 55-70 s vertical animated story shorts: 2D characters in a colourful 3D world, with ink outlines, a painted town, lens blur, gliding cameras, a march score and sound effects. Everything is rendered with three.js inside Remotion on your own PC, with no AI video generator.
+## Use the skill
 
-Proven on **The Bridge That Fell for a Song**, a 67 s short about the 1831 Broughton bridge.
+In Claude Code, copy the repository into `.claude/skills/cartoon-2d-short/` inside your project. For Codex, use `.agents/skills/cartoon-2d-short/`. Keep the root `SKILL.md`, templates and references together. In Claude or ChatGPT interfaces that accept skill uploads, package this folder in the format supported by that interface. In a chat with file access, attach the skill and the relevant sheets for storyboarding. Rendering requires a Node/Remotion environment.
 
-## What's inside
-| Path | What it is |
+Example request: “Use cartoon-2d-short to make a 45-second vertical explainer about why a lighthouse flashes. Design an original keeper and show the mechanism. Render at 60 fps.”
+
+| File | Use |
 |---|---|
-| `SKILL.md` | The skill: the full pipeline, every rule, every fix, and the final look values |
-| `templates/bridge/` | The full source of the bridge short: world, characters, ink, lens blur, grade, story/camera |
-| `templates/audio/` | The synthesized sound: SFX, march music, the mix with ducking and loudness |
-| `templates/scripts/` | Stills, side-by-side sheets, shot merge and frame-by-frame QA helpers |
-| `references/STYLE_BIBLE.md` | The script and visual formula measured from 20 reference shorts |
-| `references/reports/` | Seven measured reports: motion, depth, textures, characters, lighting, outlines, grade |
-| `references/frames/` | 38 full-size reference frames (540x960) to compare your frames against |
-| `references/sheets/` | 20 contact sheets, one per reference short, 60 frames each (1,200 frames) |
+| [SKILL.md](SKILL.md) | Brief, script, animatic, art, render and QA |
+| [Visual guide](references/STYLE_BIBLE.md) | Character design, environment, light and vertical staging |
+| [Motion study](references/MOTION.md) | Source frame numbers, cuts, pose changes and 30/60 fps timing |
+| [Reference index](references/INDEX.md) | Six timestamped sheets and the two downloadable study archives |
+| [Cutout template](templates/cutout/index.jsx) | Working 30/60 fps composition entry points |
+| [Original scene](templates/cutout/beacon.mjs) | Editable set, actor, switch, light and sparks |
 
-## Install
-1. Copy this folder to `~/.claude/skills/cartoon-3d-short/` (clone it there, or download the ZIP).
-2. You need [Remotion](https://www.remotion.dev/) with `@remotion/three`, plus Node, Python 3 and ffmpeg.
-3. In Claude Code, say: *"Use the cartoon short skill and make a short about …"*.
+Use a working Remotion project with React, Remotion and a matching version of `@remotion/cli`. Copy `templates/cutout/` to `src/cutout/` and run the still or render command in the skill. The starter is a silent six-second look test. Add the new story and narration for production. The upstream bridge and audio examples remain available for existing projects.
 
-Claude then follows `SKILL.md`: topic and facts, then script, then voice, then the shot plan in `story.ts`, then stills, then renders. Agents check your frames against the reports and the frames, and you get the final 2K render and sound mix.
-
-## Notes
-- Set `REMOTION_TMP` to a folder on a big drive. Every Remotion bundle copies `public/` (~1.3 GB) into the temp folder.
-- Story, characters and voice should always be your own. Use the references for the look, not the content.
-
-## License
-The code and docs are MIT (see `LICENSE`). The reference frames are included for style study only.
+The code and documentation use the repository's MIT license. The attributed reference images are study material from the linked video and retain their original rights.

@@ -1,44 +1,23 @@
-# the reference channel style bible (study of latest 20 shorts, 2026-10-30)
-Private study only. Videos: vids/ (720p, original EN audio), transcripts: tx/, per-video measurements: measure/summary.json,
-30 fps contact sheets: measure/<video>_sheets/ (each sheet = 2 s, 60 frames).
+# Draw the short
 
-## Format
-- Vertical 1080x1920, 30 fps, 31-78 s (median ~60 s), voice starts at frame 1-4 (no intro, no logo, no outro, no CTA).
-- Voice: one male narrator, fast and steady: 3.5-4.1 words/s (median 3.7), almost no pauses (word gaps >0.25 s total <1 s per video).
-- Loudness -14 LUFS integrated, LRA ~2.4 LU (heavily compressed). Music/SFX bed under voice only ~5-10 dB below speech.
-- Captions: one word (sometimes 2-3) at a time, white bold sans, thin black outline, lower-middle, hard swaps on each word.
-  (OUR RULE: no captions unless the user asks.)
+The reference is Rover Explains’ *The ENTIRE History Of DOCTOR DOOM*. The opening reads at three scales: a throne small enough to sit on a globe, a throne room large enough for a figure to enter, then a close-up tight enough to read two tilted eyes. Carry that change of scale into the vertical short. [Source video](https://www.youtube.com/watch?v=ZfffqOOlLAY)
 
-## Script formula (20/20 follow it)
-1. **Hook = paradox stated as fact, sentence 1, no setup.** A person did something that sounds dumb/impossible with stakes,
-   or "If you X, you'd Y", or "X is illegal, yet ...". ~10-16 words.
-2. **Setting in 1-2 lines**, present tense, concrete details (time of day, a named everyman, numbers).
-3. **Escalation, 3-6 beats**: others laugh / doubt / mock (short in-character dialogue lines), stakes climb.
-   1-2 exaggeration jokes per video (claim vs reality, "so slow X, and X was ...").
-4. **Mystery beat**: a question or "Wait, ...?" (~1 per video).
-5. **Pivot word "You see,"** (14 of 20 videos) → the real mechanism. Often an everyday analogy
-   ("Ever ...?", "think about the last time ...", "picture your body as ...").
-6. **Ironic payoff** in the last 1-2 sentences, short, lands the twist. Video ends on the last word.
-- Two modes: story mode (third person "he", named everyman, present tense) and "Imagine you're..." second person.
-- Sentences ~13.5 words median, plain spoken English, contractions, no jargon unless explained in the next clause.
+| Source moment | What is visible | Direction for an original shot |
+|---|---|---|
+| 00:06.417 | A hood encloses a large simple mask. Eye slots, pupil dots and two brow angles carry the expression. A lowercase label uses a curved arrow. | Give the lead one recognizable outer shape and one small asymmetrical detail. Reserve a clear patch of background for a label only when identification matters. |
+| 00:44.000 and 02:01.000 | Rounded cheeks, oversized white eyes, small pupils, simple mitten-like hands. A smiling couple and a scowling child use the same drawing vocabulary. | Design the resting face, then vary pupil direction, brow tilt, mouth shape and one hand. Keep the torso readable beneath the head. Define major edges with adjacent fills and use dark marks at the eyes, mouth and seams. |
+| 01:14.000 and 02:15.000 | A warm fire and tent lamps stand out against cool mountains. The workshop locates its actor with a rug, blueprint wall and wheel. | Give the scene a place-specific prop, a ground plane and a recognizable background silhouette. Keep busy details behind the actor quieter in value. |
+| 03:31.000 and 13:50.000 | A calculation fills the frame; later a chart makes the point inside a room. | Cut to a prop or diagram the viewer can understand instantly. Draw fresh labels, numbers and lettering for this story. |
+| 05:32.000 and 08:17.000 | Warm window blocks define a blue night street. In daylight a small white hand glow is set against gray smoke and pale blue towers. | Change the set's broad color values first. Add a local bright core, soft spill and a few specks at the light source. Keep the face readable outside the brightest area. |
+| 14:35.000, 15:21.000 and 17:21.000 | A small mint star separates from near-black figures, angular orange flames frame a dark throne, and a luminous green diagram lights a study. | Choose one graphic family per effect. Use hard wedges for an impact, stacked polygon shapes for flames, or concentric lines for energy. Give the effect a visible source and an end time. |
+| 18:52.000 and 21:22.000 | A foreground back view frames a second figure; a rooftop group uses clear gaps between silhouettes. | Place the viewer behind one shoulder for a reveal. For a group in 9:16, stagger the cast vertically or cut to two singles around the same prop. |
 
-## Picture
-- 2D flat cartoon characters (simple outlined faces, thin black outline, flat colors) standing in **3D toon environments**.
-- 3D environments: hand-painted textures, saturated colors, **thin black ink outlines on 3D geometry** (edges + creases),
-  soft depth of field on backgrounds, warm key light + blue/purple shadows, light pools (window light) that also tint the characters.
-- Characters receive scene light/shadow (they are lit, not pure emission), cast ground shadows.
-- Color stats (per video median): lum mean 0.43-0.54, lum std 0.21-0.29, p2 0.03-0.11 (deep darks), p98 0.9-1.0,
-  saturation 0.38-0.65 (very saturated). Lighting changes with story beats (noon -> sunset -> night-blue for the explanation).
-- Every sentence is illustrated literally; props carry the joke (beers, frogs, milk cart).
+## Color and surface
 
-## Camera / editing (measured)
-- **Hard cuts almost never**: 0-1 per video in 12/20 videos; most "cuts" detected are 4-frame flash effects.
-- Camera holds ~80% of frames (moves < 0.5 px/frame); moves are **ease-out bursts**: peak speed at the first frame of the move,
-  decaying over ~8-10 frames (720p px/frame e.g. 6, 26, 12, 14, 6, 5, 2, 1).
-- Transitions = continuous camera moves: follow an object (bullet, oil stream, ball) from one subject to the next,
-  whip pans with motion blur, fly-through (window/porthole), or a 6-8 frame crossfade dissolve when changing place.
-- Slow push-ins during holds; low camera heights; frequent dutch tilts for drama/falls.
+In the Eyes palette sample the largest two clusters were dark plum-gray `#272228` (24%) and muted green-gray `#4A5E5A` (23%). Pale gray `#CDD0CC` and ochre `#CCA264` also recur. These are aggregated image colors across locations. Choose swatches per set: muted teal shadows and amber windows for a night interior, pale blue and cream for a clinical room, or dark maroon and hot orange for a danger beat. A character's costume accent should remain recognizable when the location changes.
 
-## Effects
-- Muzzle fire, glow/aura bursts, sparkles on impact, splash sprites, speed lines, dust puffs, music notes, stars,
-  light shafts; all flat 2D cartoon sprites composited into the 3D scene.
+Use broad areas of local color, simple cast/contact shadows and restrained surface marks. The outdoor temple has geometric columns and a bright floor. The night street uses layered rooflines and dark paving. Preserve material differences with a few internal shapes, including a hard highlight on metal or a shaded fold in cloth.
+
+## Compose for a phone
+
+Design the portrait frame afresh. A literal center crop of the two-person shot at 00:44 would lose parts of the parents and their gestures. Stage the baby between the two faces at different heights, then cut closer on the reaction. Check a 270 × 480 preview with text hidden. If the important object disappears, enlarge it or give it an insert. For shot order and effect timing, use the [motion study](MOTION.md).
