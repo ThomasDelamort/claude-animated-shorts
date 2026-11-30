@@ -1,5 +1,5 @@
 ---
-name: 2D-Animation
+name: 2d-animate
 description: Create narrated vertical 2D animated explainers and story shorts with expressive cutout characters, layered illustrated sets, motivated lighting and timed graphic effects. Use for a short, storyboard, look test, or 30 or 60 fps Remotion render in the fork's reference style.
 ---
 
